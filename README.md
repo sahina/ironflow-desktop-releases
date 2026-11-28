@@ -10,7 +10,7 @@ project, with the dashboard, the docs, and a workspace-grounded coding agent in 
 - Desktop guide: <https://docs.ironflow.run/tutorials/desktop/>
 - Documentation: <https://docs.ironflow.run> · Website: <https://ironflow.run> · Cloud: <https://ironflow.run/cloud/>
 
-![Ironflow Desktop showing recent runs and component health in the dashboard, with the workspace coding agent alongside](docs/images/dashboard.png)
+![Ironflow Desktop v0.31.0 showing the Order Saga flow map. The order.placed, order.paid, and order.shipped events feed the orders projection.](docs/images/desktop-flow-map.png)
 
 ## Platform support
 
