@@ -10,6 +10,8 @@ project, with the dashboard, the docs, and a workspace-grounded coding agent in 
 - Desktop guide: <https://docs.ironflow.run/tutorials/desktop/>
 - Documentation: <https://docs.ironflow.run> · Website: <https://ironflow.run> · Cloud: <https://ironflow.run/cloud/>
 
+![Ironflow Desktop showing recent runs and component health in the dashboard, with the workspace coding agent alongside](docs/images/dashboard.png)
+
 ## Platform support
 
 > **macOS on Apple Silicon is the only supported platform.** Windows and Linux builds are published
@@ -24,14 +26,6 @@ Requirements: macOS 12+ (Apple Silicon), Windows 10+ (x64), or Linux x64. Detail
 [system requirements](https://docs.ironflow.run/tutorials/desktop/#system-requirements).
 
 ## Screenshots
-
-### Dashboard + Ironflow agent — live metrics with a coding agent alongside
-
-Functions, runs, workers, component health, and the event feed at a glance. The **Ironflow agent**
-panel on the right is a coding agent grounded in your workspace, the Ironflow runtime, and the
-built-in Ironflow skills — it can build and verify against your running server without leaving the app.
-
-![Ironflow Desktop dashboard showing the Overview page with metrics and the Ironflow agent panel](docs/images/dashboard.png)
 
 ### Add a workspace — point Ironflow at your project
 
